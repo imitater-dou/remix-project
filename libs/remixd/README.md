@@ -82,7 +82,8 @@ remixd creates a websocket connection with Remix Web3 on different ports. Ports 
 - **65520** : For `remixd` websocket listener, to share a project from local device with Remix Web3. Shared folder will be loaded in the Remix Web3 File Explorer workspace named localhost [See more](https://remix-ide.readthedocs.io/en/latest/remixd.html)
 - **65522** : For `Hardhat` websocket listener, to enable the Hardhat Compilation using Remix Web3 Solidity Compiler plugin, if shared folder is a Hardhat project [See more](https://remix-ide.readthedocs.io/en/latest/hardhat.html)
 - **65523** : For `Slither` websocket listener, to enable the Slither Analysis using Remix Web3 Solidity Static Analysis plugin [See more](https://remix-ide.readthedocs.io/en/latest/slither.html)
-- **65524** : For `Truffle` websocket listener, to enable the Truffle Compilation using Remix Web3 Solidity Compiler plugin, if shared folder is a Truffle project [See more](https://remix-ide.readthedocs.io/en/latest/truffle.html)
+- **65524** : For `Truffle` websocket listener, to enable the Truffle Compilation using Remix Web3 Solidity Compiler plugin, if shared folder is a Truffle project
+- **65525** : For `Foundry` websocket listener, to enable the Foundry Compilation using Remix Web3 Solidity Compiler plugin, if shared folder is a Foundry project
 
 Note: Please make sure your system is secured enough and these ports are not opened nor forwarded.
  
